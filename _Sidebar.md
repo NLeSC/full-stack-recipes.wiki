@@ -1,2 +1,0 @@
-AUth
-home
